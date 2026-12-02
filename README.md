@@ -1,4 +1,5 @@
 # Análisis Relacional de Víctimas en Carpetas de Investigación (FGJ CDMX 2023)
+### Sebastian Cruz Moreno
 
 Proyecto final de la materia **Bases de Datos (COM-12101-001)**. Implementa el ciclo completo de ingeniería de datos relacionales en **PostgreSQL** (exclusivamente con SQL para ingesta, análisis exploratorio, limpieza, normalización hasta 4FN y analítica avanzada) y expone operaciones CRUD mediante **FastAPI**.
 
